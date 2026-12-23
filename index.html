@@ -3,95 +3,161 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#070914">
-<meta name="description" content="وب‌سایت رسمی و شخصی امیرعباس اردستانی">
-<title>AMIR ABBAS ARDESTANI — Personal Portfolio</title>
+<meta name="theme-color" content="#080d1b">
+<title>Amir Abbas Ardestani | Personal Portfolio</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
-:root{--bg:#070914;--panel:#101426;--panel2:#151b31;--white:#f5f7ff;--muted:#a2abc2;--cyan:#62f5df;--blue:#6c8cff;--purple:#a879ff;--line:rgba(255,255,255,.1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,#1a3260 0,transparent 34%),radial-gradient(ellipse at 85% 40%,#251747 0,transparent 32%),linear-gradient(145deg,#070914,#090d1c 60%,#080b16)}
-a{color:inherit;text-decoration:none}.container{width:min(1160px,91%);margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(7,9,20,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{direction:ltr;font-weight:900;letter-spacing:1.2px;font-size:1.1rem}.logo b{color:var(--cyan)}.links{display:flex;gap:24px;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--cyan)}
-.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:7px 12px;font:inherit}
-.hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:80px 0 70px}
-.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(98,245,223,.25);background:rgba(98,245,223,.07);color:var(--cyan);border-radius:100px;padding:6px 14px;font-size:.82rem}
-.pulse{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 14px var(--cyan)}
-h1{font-size:clamp(2.6rem,6vw,5.3rem);line-height:1.28;margin:22px 0 10px;font-weight:900;letter-spacing:-2px}
-.name{background:linear-gradient(100deg,var(--cyan),#8eb7ff 55%,#c39aff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.subtitle{font-size:1.2rem;color:#d4d9e8;margin:0 0 12px}.desc{color:var(--muted);max-width:620px;font-size:1rem}
-.ctas{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 21px;border-radius:13px;border:1px solid var(--line);font-weight:700;transition:.25s}.btn:hover{transform:translateY(-3px);border-color:var(--cyan)}.btn-main{background:linear-gradient(110deg,#3bdbc9,#6b91ff);color:#07111a;border:0;box-shadow:0 10px 35px #45d9ca30}
-.visual{position:relative;display:grid;place-items:center;min-height:420px}.orbit{position:absolute;width:370px;height:370px;border:1px solid #6c8cff38;border-radius:50%;animation:spin 24s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 20px var(--cyan)}.orbit:before{top:48px;left:45px}.orbit:after{bottom:42px;right:32px;background:var(--purple);box-shadow:0 0 20px var(--purple)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.core{width:260px;height:300px;border-radius:38px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:linear-gradient(145deg,#172847,#111326 65%);border:1px solid #ffffff20;box-shadow:0 30px 100px #0009,0 0 60px #658bff20;transform:rotate(-3deg)}
-.monogram{font-size:5.5rem;font-weight:900;line-height:1;background:linear-gradient(135deg,var(--cyan),#91a7ff,var(--purple));-webkit-background-clip:text;color:transparent;direction:ltr}.core small{color:var(--muted);letter-spacing:3px;direction:ltr;font-size:.7rem;margin-top:15px}
-.float{position:absolute;background:#111a2ddd;border:1px solid var(--line);padding:9px 14px;border-radius:12px;color:#dce7ff;font-size:.82rem;backdrop-filter:blur(10px)}.f1{top:55px;right:0}.f2{bottom:65px;left:0}
-.section{padding:80px 0}.kicker{color:var(--cyan);font-size:.8rem;letter-spacing:2px;direction:ltr;text-align:right}.heading{font-size:2rem;margin:5px 0 28px;font-weight:800}.heading span{color:var(--cyan)}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:22px}.glass{background:linear-gradient(145deg,#151b30dd,#0e1325dd);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 20px 60px #0002}.glass p{color:var(--muted);margin:0}.quote{font-size:1.15rem;color:#e9f1ff!important;border-right:3px solid var(--cyan);padding-right:17px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#151b30,#0c1121);border:1px solid var(--line);border-radius:20px;padding:23px;transition:.25s;position:relative;overflow:hidden}.card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#6c8cff0d;left:-50px;bottom:-60px}.card:hover{transform:translateY(-6px);border-color:#62f5df70}.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,#62f5df22,#8a83ff22);border:1px solid #ffffff12;margin-bottom:15px}.card h3{margin:0 0 7px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.91rem}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.stat{text-align:center;padding:20px 10px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}.stat strong{display:block;font-size:1.8rem;color:var(--cyan);direction:ltr}.stat span{font-size:.82rem;color:var(--muted)}
-.skills{display:flex;flex-wrap:wrap;gap:11px}.skill{padding:9px 16px;border:1px solid #6c8cff40;background:#6c8cff12;border-radius:12px;color:#dce5ff}
-.goal{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(110deg,#112b38,#17152f);border:1px solid #62f5df30;border-radius:24px;padding:30px}.goal h3{font-size:1.4rem;margin:0 0 8px}.goal p{color:var(--muted);margin:0;max-width:760px}.goal-mark{font-size:3.5rem}
-.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.handle{direction:ltr;display:inline-block;color:var(--cyan);font-weight:800;font-size:1.05rem}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:55px}.visual{min-height:390px}.about{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.links{display:none;position:absolute;top:76px;right:0;left:0;padding:20px;background:#0c1121;flex-direction:column}.links.open{display:flex}.menu{display:block}.hero{padding-top:45px}.visual{transform:scale(.88);margin:-15px 0}.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.section{padding:58px 0}.goal{align-items:flex-start}.heading{font-size:1.7rem}}
+:root{--bg:#070b16;--panel:rgba(17,26,48,.72);--line:rgba(120,170,255,.18);--text:#eef4ff;--muted:#aab8d2;--cyan:#51e2ff;--blue:#6c8cff;--gold:#ffd477;--shadow:0 20px 70px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 15%,#14244b 0,transparent 30%),radial-gradient(circle at 90% 35%,#102b3b 0,transparent 28%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(120,160,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.12) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}.particle{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan);animation:float linear infinite;opacity:.55}
+@keyframes float{from{transform:translateY(105vh) scale(.5)}to{transform:translateY(-10vh) scale(1.3)}}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}.nav{position:sticky;top:12px;z-index:20;margin:14px auto 0;width:min(1120px,94%);display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(7,12,25,.78);backdrop-filter:blur(18px);box-shadow:var(--shadow)}
+.brand{font-weight:900;letter-spacing:.5px}.brand b{color:var(--cyan)}.navlinks{display:flex;gap:20px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--cyan)}.actions{display:flex;gap:8px;align-items:center}.btn{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);padding:10px 14px;border-radius:12px;cursor:pointer;font:inherit;font-size:13px;transition:.25s}.btn:hover{transform:translateY(-3px);border-color:var(--cyan);box-shadow:0 8px 25px #51e2ff20}.btn.primary{background:linear-gradient(120deg,#397dff,#28c8dc);color:#06101e;border:0;font-weight:800}
+.hero{min-height:84vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px;padding:90px 0 65px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);border:1px solid var(--line);background:#51e2ff0c;padding:9px 13px;border-radius:50px;font-size:12px}.pulse{width:7px;height:7px;border-radius:50%;background:#56f6b2;box-shadow:0 0 14px #56f6b2}.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.18;margin:22px 0 12px;letter-spacing:-2px}.gradient{background:linear-gradient(100deg,#fff 10%,var(--cyan) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}.subtitle{font-size:clamp(17px,2.4vw,24px);color:var(--muted);min-height:38px}.cursor{display:inline-block;width:2px;height:1em;background:var(--cyan);vertical-align:middle;animation:blink .8s infinite}@keyframes blink{50%{opacity:0}}
+.lead{max-width:650px;line-height:2.1;color:#c1cde2;font-size:15px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.social-line{margin-top:24px;color:var(--muted);font-size:13px}.social-line a{color:var(--gold);margin-inline-start:8px}
+.orbit-wrap{display:grid;place-items:center;min-height:390px;position:relative}.orbit{width:min(340px,75vw);aspect-ratio:1;border:1px solid #51e2ff42;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 70px #338bff18,inset 0 0 60px #338bff12;animation:spin 24s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6c8cff45;border-radius:50%;inset:25px;transform:rotateX(68deg)}.orbit:after{inset:50px;transform:rotateY(68deg)}@keyframes spin{to{transform:rotate(360deg)}}.core{width:190px;height:190px;border-radius:34px;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#172d55,#0c1428);border:1px solid #69dcff66;box-shadow:0 0 55px #43cfff25;transform:rotate(-7deg);animation:corefloat 5s ease-in-out infinite}.core strong{font-size:52px;letter-spacing:-5px;color:var(--cyan);text-shadow:0 0 25px #51e2ff88}.core span{font-size:11px;color:var(--muted);letter-spacing:2px;direction:ltr}@keyframes corefloat{50%{transform:rotate(4deg) translateY(-10px)}}
+.orbit-tag{position:absolute;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:#0c172b;color:var(--muted);font-size:11px;box-shadow:var(--shadow)}.tag1{top:12%;right:0}.tag2{bottom:13%;left:0}.tag3{top:18%;left:0}
+.section{padding:65px 0}.section-head{margin-bottom:28px}.kicker{color:var(--cyan);font-size:12px;letter-spacing:2px;text-transform:uppercase}.section h2{font-size:clamp(27px,4vw,39px);margin:10px 0}.section-desc{color:var(--muted);line-height:2;max-width:760px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:23px;border:1px solid var(--line);border-radius:20px;background:var(--panel);backdrop-filter:blur(14px);box-shadow:var(--shadow);transition:.3s;position:relative;overflow:hidden}.card:before{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#51e2ff12;filter:blur(30px);top:-65px;left:-50px}.card:hover{transform:translateY(-7px);border-color:#51e2ff75}.icon{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:#51e2ff12;color:var(--cyan);font-size:21px;margin-bottom:16px}.card h3{margin:0 0 10px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:2}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{padding:25px;border:1px solid var(--line);border-radius:20px;background:var(--panel)}.panel h3{margin-top:0}.panel p{color:var(--muted);line-height:2;font-size:14px}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.chip{font-size:12px;color:#d9e8ff;border:1px solid var(--line);background:#ffffff08;padding:8px 11px;border-radius:30px}
+.timeline{display:grid;gap:13px}.timeline-item{display:flex;gap:14px;align-items:flex-start;padding:15px;border-radius:15px;background:#ffffff06;border:1px solid #ffffff0c}.dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px #ffd47788;margin-top:6px;flex:none}.timeline-item p{margin:0}.timeline-item b{display:block;margin-bottom:5px}
+.skill{margin:17px 0}.skill-top{display:flex;justify-content:space-between;color:#dce7fa;font-size:13px;margin-bottom:8px}.bar{height:7px;border-radius:20px;background:#ffffff12;overflow:hidden}.bar span{display:block;height:100%;width:0;border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width 1.5s ease}
+.goal{border:1px solid #ffd47755;background:linear-gradient(120deg,#ffd47712,#51e2ff08);border-radius:22px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px}.goal h3{font-size:23px;margin:0 0 8px}.goal p{color:var(--muted);line-height:2;margin:0;font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-link{display:flex;align-items:center;justify-content:space-between;padding:18px;border-radius:16px;background:#ffffff07;border:1px solid var(--line);transition:.25s}.contact-link:hover{border-color:var(--cyan);transform:translateX(-4px)}.contact-link small{display:block;color:var(--muted);margin-top:5px}.contact-link strong{font-size:14px}.arrow{color:var(--cyan);font-size:20px}
+footer{padding:30px 0 45px;text-align:center;color:#8392ad;border-top:1px solid #ffffff10;font-size:12px}.footer-name{color:var(--cyan)}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+.top{position:fixed;bottom:22px;left:22px;z-index:30;width:43px;height:43px;border-radius:14px;background:#132746;border:1px solid var(--line);color:var(--cyan);cursor:pointer;opacity:0;pointer-events:none;transition:.25s}.top.show{opacity:1;pointer-events:auto}
+[dir="ltr"] body{text-align:left}[dir="ltr"] .hero,[dir="ltr"] .dual,[dir="ltr"] .contact{direction:ltr}[dir="ltr"] .timeline-item{direction:ltr}[dir="ltr"] .contact-link:hover{transform:translateX(4px)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;padding-top:65px;gap:15px}.lead{margin:auto}.hero-buttons,.social-line{justify-content:center}.orbit-wrap{min-height:330px}.grid{grid-template-columns:1fr 1fr}.navlinks{display:none}.dual,.contact{grid-template-columns:1fr}.goal{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.nav{padding:10px}.brand{font-size:13px}.btn{padding:9px 11px}.hero h1{letter-spacing:-1px}.orbit{width:270px}.core{width:150px;height:150px}.core strong{font-size:43px}.section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Extra mobile-first refinements */
+@media(max-width:600px){
+  body{font-size:14px}
+  .container{width:calc(100% - 30px)}
+  .nav{width:calc(100% - 20px);top:6px;margin-top:8px;padding:9px 11px;border-radius:15px;gap:8px}
+  .brand{font-size:12px;white-space:nowrap}
+  .actions{gap:6px}
+  .actions .btn{font-size:11px;padding:8px 10px;border-radius:10px}
+  .hero{min-height:auto;padding:62px 0 34px;gap:8px}
+  .hero h1{font-size:clamp(34px,10vw,49px);line-height:1.35;margin:17px 0 10px}
+  .eyebrow{font-size:10px;padding:8px 11px}
+  .subtitle{font-size:15px;min-height:48px;line-height:1.9}
+  .lead{font-size:13px;line-height:2.05}
+  .hero-buttons{display:grid;grid-template-columns:1fr;gap:9px;margin-top:20px}
+  .hero-buttons .btn{width:100%;min-height:44px}
+  .social-line{font-size:11px;line-height:2}
+  .orbit-wrap{min-height:275px;margin-top:4px}
+  .orbit{width:min(245px,70vw)}
+  .core{width:135px;height:135px;border-radius:27px}
+  .core strong{font-size:39px}
+  .orbit-tag{font-size:9px;padding:7px 9px}
+  .tag1{top:8%;right:1%}.tag2{bottom:8%;left:0}.tag3{top:13%;left:0}
+  .section{padding:38px 0}
+  .section-head{margin-bottom:20px}
+  .section h2{font-size:25px;line-height:1.5}
+  .section-desc{font-size:12px;line-height:2}
+  .grid{grid-template-columns:1fr;gap:11px}
+  .card,.panel{padding:18px;border-radius:17px}
+  .card h3{font-size:15px}
+  .card p,.panel p{font-size:12px;line-height:2}
+  .dual{grid-template-columns:1fr;gap:11px}
+  .timeline-item{padding:12px;gap:10px;font-size:12px;line-height:1.9}
+  .chips{gap:7px}
+  .chip{font-size:10px;padding:7px 9px}
+  .skill-top{font-size:11px}
+  .goal{padding:20px;border-radius:18px;gap:14px}
+  .goal h3{font-size:19px;line-height:1.6}
+  .goal p{font-size:12px;line-height:2}
+  .contact{grid-template-columns:1fr;gap:10px}
+  .contact-link{padding:15px;border-radius:14px}
+  .contact-link strong{font-size:12px}
+  .contact-link small{font-size:10px}
+  footer{padding:24px 0 34px;font-size:10px;line-height:2}
+  .top{bottom:14px;left:14px;width:40px;height:40px}
+}
+@media(max-width:360px){
+  .brand{font-size:10px}
+  .actions .btn{font-size:10px;padding:7px 8px}
+  .hero h1{font-size:32px}
+  .orbit{width:220px}
+  .section h2{font-size:22px}
+}
+
 </style>
 </head>
 <body>
-<header><div class="container nav">
-  <a class="logo" href="#home">INFO_<b>AMIR</b>_ABBAS</a>
-  <button class="menu" id="menu" aria-label="باز کردن منو">☰</button>
-  <nav class="links" id="links"><a href="#about">درباره من</a><a href="#education">تحصیلات</a><a href="#skills">مهارت‌ها</a><a href="#future">اهداف</a><a href="#contact">ارتباط</a></nav>
-</div></header>
+<div id="particles"></div>
+<nav class="nav">
+  <div class="brand"><b>AA</b> / PORTFOLIO</div>
+  <div class="navlinks"><a href="#about" data-fa="درباره من" data-en="About">درباره من</a><a href="#journey" data-fa="مسیر من" data-en="My Journey">مسیر من</a><a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a><a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a></div>
+  <div class="actions"><button class="btn" id="langBtn" aria-label="Change language">EN</button><a class="btn primary" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">Eitaa ↗</a></div>
+</nav>
 <main class="container">
-<section class="hero" id="home">
-  <div>
-    <div class="pill"><i class="pulse"></i> وب‌سایت شخصی و رسمی</div>
-    <h1>من <span class="name">امیرعباس<br>اردستانی</span> هستم.</h1>
-    <p class="subtitle">دانش‌آموز • علاقه‌مند به فناوری و دنیای کامپیوتر</p>
-    <p class="desc">به دنیای یادگیری، تکنولوژی و ساختن چیزهای تازه علاقه دارم. اینجا گوشه‌ای از مسیر، مهارت‌ها، دستاوردها و هدف‌های من را می‌بینید.</p>
-    <div class="ctas"><a class="btn btn-main" href="#about">کشف دنیای من <span>↙</span></a><a class="btn" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">ارتباط در ایتا ↗</a></div>
-  </div>
-  <div class="visual" aria-label="نشان حروف اول نام">
-    <div class="orbit"></div><div class="core"><div class="monogram">AA</div><small>AMIR ABBAS</small></div>
-    <div class="float f1">✦ آینده‌نگر و خلاق</div><div class="float f2">⌘ Tech enthusiast</div>
-  </div>
+<section class="hero">
+ <div>
+  <span class="eyebrow"><i class="pulse"></i><span data-fa="خوش آمدید به فضای شخصی من" data-en="WELCOME TO MY DIGITAL SPACE">خوش آمدید به فضای شخصی من</span></span>
+  <h1><span data-fa="امیرعباس" data-en="AMIR ABBAS">امیرعباس</span><br><span class="gradient" data-fa="اردستانی" data-en="ARDESTANI">اردستانی</span></h1>
+  <div class="subtitle"><span id="typed"></span><i class="cursor"></i></div>
+  <p class="lead" data-fa="من یک دانش‌آموز علاقه‌مند به دنیای فناوری، کامپیوتر و یادگیری هستم. اینجا گوشه‌ای از مسیر، توانایی‌ها، دستاوردها و هدف‌هایی را می‌بینید که با انگیزه و پشتکار دنبال می‌کنم؛ از یادگیری زبان انگلیسی تا کشف دنیای برنامه‌نویسی و طراحی وب." data-en="I am a student interested in technology, computers, and continuous learning. This is my digital space to share my journey, skills, achievements, and ambitions — from learning English to exploring programming and web design.">من یک دانش‌آموز علاقه‌مند به دنیای فناوری، کامپیوتر و یادگیری هستم. اینجا گوشه‌ای از مسیر، توانایی‌ها، دستاوردها و هدف‌هایی را می‌بینید که با انگیزه و پشتکار دنبال می‌کنم؛ از یادگیری زبان انگلیسی تا کشف دنیای برنامه‌نویسی و طراحی وب.</p>
+  <div class="hero-buttons"><a class="btn primary" href="#about" data-fa="بیشتر درباره من ↓" data-en="EXPLORE MY PROFILE ↓">بیشتر درباره من ↓</a><a class="btn" href="https://eitaa.com/AAARDESTANI" target="_blank" rel="noopener" data-fa="حساب شخصی ایتا ↗" data-en="PERSONAL EITAA ↗">حساب شخصی ایتا ↗</a></div>
+  <div class="social-line"><span data-fa="شناسه اصلی:" data-en="MAIN ID:">شناسه اصلی:</span> <a href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">@INFO_AMIR_ABBAS</a></div>
+ </div>
+ <div class="orbit-wrap" aria-label="AA digital emblem"><div class="orbit"><div class="core"><div><strong>AA</strong><br><span>AMIR ABBAS</span></div></div></div><span class="orbit-tag tag1">TECH &amp; IT</span><span class="orbit-tag tag2">LEARN • CREATE</span><span class="orbit-tag tag3">FUTURE</span></div>
 </section>
-<section class="section" id="about">
-  <div class="kicker">01 / ABOUT ME</div><h2 class="heading">درباره <span>من</span></h2>
-  <div class="about">
-    <div class="glass"><p class="quote">«یادگیری متوقف نمی‌شود؛ هر مهارت تازه، یک قدم به آینده نزدیک‌تر است.»</p></div>
-    <div class="glass"><p>من امیرعباس اردستانی هستم؛ دانش‌آموزی با علاقه به کامپیوتر، برنامه‌نویسی و طراحی وب. تلاش می‌کنم با پشتکار و یادگیری مداوم توانایی‌هایم را توسعه بدهم و در آینده از دانش خود برای ساختن ایده‌های مفید و کمک به پیشرفت کشور استفاده کنم.</p></div>
-  </div>
+<section class="section reveal" id="about">
+ <div class="section-head"><span class="kicker">01 / ABOUT</span><h2 data-fa="درباره من | About Me" data-en="About Me">درباره من | About Me</h2><p class="section-desc" data-fa="یادگیری برای من فقط جمع‌کردن اطلاعات نیست؛ فرصتی است برای ساختن ایده‌ها، حل مسئله و تبدیل علاقه به توانایی واقعی. تلاش می‌کنم هر روز چیز تازه‌ای یاد بگیرم و قدمی به هدف‌هایم نزدیک‌تر شوم." data-en="Learning is more than collecting information. It is a way to build ideas, solve problems, and turn curiosity into real skills. I aim to learn something new and move one step closer to my goals every day.">یادگیری برای من فقط جمع‌کردن اطلاعات نیست؛ فرصتی است برای ساختن ایده‌ها، حل مسئله و تبدیل علاقه به توانایی واقعی. تلاش می‌کنم هر روز چیز تازه‌ای یاد بگیرم و قدمی به هدف‌هایم نزدیک‌تر شوم.</p></div>
+ <div class="grid">
+  <article class="card"><div class="icon">⌘</div><h3 data-fa="علاقه‌مند به فناوری" data-en="Technology Enthusiast">علاقه‌مند به فناوری</h3><p data-fa="دنیای کامپیوتر، ابزارهای دیجیتال و راه‌حل‌های خلاقانه برای من جذاب است." data-en="I enjoy exploring computers, digital tools, and creative technology solutions.">دنیای کامپیوتر، ابزارهای دیجیتال و راه‌حل‌های خلاقانه برای من جذاب است.</p></article>
+  <article class="card"><div class="icon">⌨</div><h3 data-fa="کدنویسی و طراحی وب" data-en="Coding & Web Design">کدنویسی و طراحی وب</h3><p data-fa="به ساخت وب‌سایت، یادگیری زبان‌های برنامه‌نویسی و تبدیل ایده‌ها به پروژه علاقه دارم." data-en="I am interested in building websites, learning programming languages, and turning ideas into projects.">به ساخت وب‌سایت، یادگیری زبان‌های برنامه‌نویسی و تبدیل ایده‌ها به پروژه علاقه دارم.</p></article>
+  <article class="card"><div class="icon">✦</div><h3 data-fa="رشد و یادگیری" data-en="Growth Mindset">رشد و یادگیری</h3><p data-fa="پشتکار، نظم و یادگیری مداوم را بخش مهمی از مسیر پیشرفت می‌دانم." data-en="I believe consistency, curiosity, and continuous learning are essential for progress.">پشتکار، نظم و یادگیری مداوم را بخش مهمی از مسیر پیشرفت می‌دانم.</p></article>
+ </div>
 </section>
-<section class="section" id="education">
-  <div class="kicker">02 / EDUCATION & ACHIEVEMENTS</div><h2 class="heading">تحصیلات و <span>دستاوردها</span></h2>
-  <div class="cards">
-    <article class="card"><div class="ico">🎓</div><h3>آموزش زبان انگلیسی</h3><p>گذراندن ۱۷ ترم آموزش زبان؛ طبق اطلاعات اعلام‌شده، نمره تمام کارنامه‌های زبان ۱۰۰ بوده است. ادامه یادگیری در آموزشگاه گویا.</p></article>
-    <article class="card"><div class="ico">💻</div><h3>گواهینامه بین‌المللی ICDL</h3><p>دارای مدرک بین‌المللی ICDL در حوزه کامپیوتر از سازمان آموزش فنی‌وحرفه‌ای کشور؛ نمرات اعلام‌شده در بخش‌های ICDL همگی ۱۰۰.</p></article>
-    <article class="card"><div class="ico">🚀</div><h3>مسیر رشد</h3><p>علاقه‌مند به یادگیری مهارت‌های تازه، تجربه پروژه‌های عملی و توسعه توانایی‌های علمی و دیجیتال.</p></article>
-  </div>
-  <div class="stats"><div class="stat"><strong>17</strong><span>ترم آموزش زبان</span></div><div class="stat"><strong>100</strong><span>نمره کارنامه‌های زبان، طبق اعلام</span></div><div class="stat"><strong>ICDL</strong><span>مدرک بین‌المللی کامپیوتر</span></div></div>
+<section class="section reveal" id="journey">
+ <div class="section-head"><span class="kicker">02 / JOURNEY</span><h2 data-fa="مسیر آموزشی و دستاوردها" data-en="Education & Achievements">مسیر آموزشی و دستاوردها</h2><p class="section-desc" data-fa="هر تجربه آموزشی، فرصتی برای تقویت مهارت‌ها و ساختن پایه‌ای محکم‌تر برای آینده است." data-en="Every learning experience is a chance to strengthen my skills and build a stronger foundation for the future.">هر تجربه آموزشی، فرصتی برای تقویت مهارت‌ها و ساختن پایه‌ای محکم‌تر برای آینده است.</p></div>
+ <div class="dual">
+  <div class="panel"><h3 data-fa="آموزش و یادگیری" data-en="Learning Path">آموزش و یادگیری</h3><div class="timeline">
+   <div class="timeline-item"><i class="dot"></i><p><b data-fa="زبان انگلیسی" data-en="English Language">زبان انگلیسی</b><span data-fa="گذراندن ۱۷ ترم آموزشی؛ طبق کارنامه‌های دریافت‌شده، نمرات همه ترم‌ها ۱۰۰ بوده است." data-en="Completed 17 learning terms; all term report-card scores were 100, as shared.">گذراندن ۱۷ ترم آموزشی؛ طبق کارنامه‌های دریافت‌شده، نمرات همه ترم‌ها ۱۰۰ بوده است.</span></p></div>
+   <div class="timeline-item"><i class="dot"></i><p><b data-fa="مهارت‌های هفت‌گانه کامپیوتر (ICDL)" data-en="ICDL Computer Skills">مهارت‌های هفت‌گانه کامپیوتر (ICDL)</b><span data-fa="دریافت گواهینامه بین‌المللی ICDL از سازمان آموزش فنی‌وحرفه‌ای کشور." data-en="International ICDL certificate issued through Iran’s Technical and Vocational Training Organization.">دریافت گواهینامه بین‌المللی ICDL از سازمان آموزش فنی‌وحرفه‌ای کشور.</span></p></div>
+  </div></div>
+  <div class="panel"><h3 data-fa="نگاه من به مهارت‌ها" data-en="My Skills Focus">نگاه من به مهارت‌ها</h3><p data-fa="در کنار آموزش رسمی، به تمرین عملی، تجربه‌کردن و ساخت پروژه‌های کوچک اهمیت می‌دهم. هدفم این است که آموخته‌ها را به مهارت‌هایی کاربردی تبدیل کنم." data-en="Alongside formal learning, I value hands-on practice, experimentation, and building small projects. My goal is to turn knowledge into practical skills.">در کنار آموزش رسمی، به تمرین عملی، تجربه‌کردن و ساخت پروژه‌های کوچک اهمیت می‌دهم. هدفم این است که آموخته‌ها را به مهارت‌هایی کاربردی تبدیل کنم.</p><div class="chips"><span class="chip">Computer</span><span class="chip">ICDL</span><span class="chip">English</span><span class="chip">Web Design</span><span class="chip">Programming</span></div></div>
+ </div>
 </section>
-<section class="section" id="skills">
-  <div class="kicker">03 / INTERESTS</div><h2 class="heading">مهارت‌ها و <span>علاقه‌مندی‌ها</span></h2>
-  <div class="skills"><span class="skill">⌨️ کامپیوتر</span><span class="skill">⌘ برنامه‌نویسی</span><span class="skill">🌐 طراحی وب‌سایت</span><span class="skill">📚 زبان انگلیسی</span><span class="skill">💡 ایده‌پردازی</span><span class="skill">📈 یادگیری مستمر</span></div>
+<section class="section reveal" id="skills">
+ <div class="section-head"><span class="kicker">03 / SKILLS</span><h2 data-fa="علاقه‌ها و مهارت‌های در حال توسعه" data-en="Interests & Skills in Progress">علاقه‌ها و مهارت‌های در حال توسعه</h2><p class="section-desc" data-fa="این بخش نشان‌دهنده زمینه‌هایی است که به آن‌ها علاقه دارم و برای یادگیری و تقویتشان تلاش می‌کنم؛ نه رتبه‌بندی یا ادعای تخصص حرفه‌ای." data-en="These are areas I enjoy and continue to develop — not professional proficiency ratings.">این بخش نشان‌دهنده زمینه‌هایی است که به آن‌ها علاقه دارم و برای یادگیری و تقویتشان تلاش می‌کنم؛ نه رتبه‌بندی یا ادعای تخصص حرفه‌ای.</p></div>
+ <div class="dual"><div class="panel">
+  <div class="skill"><div class="skill-top"><span>Computer &amp; Digital Skills</span><span>Learning</span></div><div class="bar"><span data-width="88%"></span></div></div>
+  <div class="skill"><div class="skill-top"><span>English Language</span><span>Learning</span></div><div class="bar"><span data-width="82%"></span></div></div>
+  <div class="skill"><div class="skill-top"><span>Web Design</span><span>Exploring</span></div><div class="bar"><span data-width="68%"></span></div></div>
+  <div class="skill"><div class="skill-top"><span>Programming</span><span>Exploring</span></div><div class="bar"><span data-width="58%"></span></div></div>
+ </div><div class="panel"><h3 data-fa="چیزهایی که دوست دارم بسازم" data-en="What I Love to Create">چیزهایی که دوست دارم بسازم</h3><p data-fa="وب‌سایت‌های کاربردی، صفحه‌های شخصی خلاقانه، ابزارهای ساده و پروژه‌هایی که یادگیری را به تجربه‌ای واقعی تبدیل می‌کنند." data-en="Useful websites, creative personal pages, simple tools, and projects that turn learning into real-world experience.">وب‌سایت‌های کاربردی، صفحه‌های شخصی خلاقانه، ابزارهای ساده و پروژه‌هایی که یادگیری را به تجربه‌ای واقعی تبدیل می‌کنند.</p><div class="chips"><span class="chip">Creative Thinking</span><span class="chip">Problem Solving</span><span class="chip">Technology</span><span class="chip">Learning</span></div></div></div>
 </section>
-<section class="section" id="future">
-  <div class="kicker">04 / MY VISION</div><h2 class="heading">نگاه من به <span>آینده</span></h2>
-  <div class="goal"><div><h3>هدف: مهندس کامپیوتر شدن</h3><p>می‌خواهم دانش خود را در زمینه کامپیوتر و فناوری عمیق‌تر کنم، برنامه‌نویسی را جدی‌تر دنبال کنم و در آینده با ساخت محصولات و راهکارهای کاربردی، سهمی در پیشرفت کشور داشته باشم.</p></div><div class="goal-mark">✧</div></div>
+<section class="section reveal">
+ <div class="goal"><div><span class="kicker">04 / VISION</span><h3 data-fa="هدف من: مهندس کامپیوتر شدن" data-en="My Goal: Becoming a Computer Engineer">هدف من: مهندس کامپیوتر شدن</h3><p data-fa="می‌خواهم با یادگیری، تلاش و خلاقیت در مسیر فناوری پیشرفت کنم و در آینده سهمی مثبت در توسعه و پیشرفت کشورم داشته باشم." data-en="I want to grow in technology through learning, dedication, and creativity — and contribute positively to my country’s development in the future.">می‌خواهم با یادگیری، تلاش و خلاقیت در مسیر فناوری پیشرفت کنم و در آینده سهمی مثبت در توسعه و پیشرفت کشورم داشته باشم.</p></div><span class="icon" style="width:65px;height:65px;font-size:30px;margin:0">⌁</span></div>
 </section>
-<section class="section" id="contact">
-  <div class="kicker">05 / CONTACT</div><h2 class="heading">راه‌های <span>ارتباط</span></h2>
-  <div class="glass contact"><div><h3 style="margin:0 0 5px">در فضای ایتا همراه من باشید</h3><span class="handle">@INFO_AMIR_ABBAS</span></div><a class="btn btn-main" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">ورود به صفحه ایتا ↗</a></div>
+<section class="section reveal" id="contact">
+ <div class="section-head"><span class="kicker">05 / CONNECT</span><h2 data-fa="راه‌های ارتباط با من" data-en="Connect With Me">راه‌های ارتباط با من</h2><p class="section-desc" data-fa="برای دنبال‌کردن مطالب و فعالیت‌هایم می‌توانید از حساب‌های ایتا استفاده کنید." data-en="You can follow my updates and activities through my Eitaa accounts.">برای دنبال‌کردن مطالب و فعالیت‌هایم می‌توانید از حساب‌های ایتا استفاده کنید.</p></div>
+ <div class="contact">
+  <a class="contact-link" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener"><span><strong>INFO_AMIR_ABBAS</strong><small data-fa="حساب معرفی و محتوای من" data-en="My info & content account">حساب معرفی و محتوای من</small></span><b class="arrow">↗</b></a>
+  <a class="contact-link" href="https://eitaa.com/AAARDESTANI" target="_blank" rel="noopener"><span><strong>AAARDESTANI</strong><small data-fa="حساب شخصی ایتا" data-en="Personal Eitaa account">حساب شخصی ایتا</small></span><b class="arrow">↗</b></a>
+ </div>
 </section>
 </main>
-<footer><div class="container foot"><span><b style="color:var(--cyan)">INFO_AMIR_ABBAS</b> — امیرعباس اردستانی</span><span>ساخته‌شده با علاقه به فناوری · © 2026</span></div></footer>
+<footer><div class="container"><span class="footer-name">AMIR ABBAS ARDESTANI</span><p data-fa="ساخته‌شده با علاقه به یادگیری، فناوری و آینده." data-en="Built with curiosity for learning, technology, and the future.">ساخته‌شده با علاقه به یادگیری، فناوری و آینده.</p>© <span id="year"></span> — All rights reserved.</div></footer>
+<button class="top" id="topBtn" aria-label="Back to top">↑</button>
 <script>
-const menu=document.getElementById('menu'),links=document.getElementById('links');
-menu.addEventListener('click',()=>links.classList.toggle('open'));
-links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const $=s=>document.querySelector(s);let lang='fa';
+const phrases={fa:['دانش‌آموز | علاقه‌مند به فناوری و کامپیوتر','در مسیر یادگیری، خلاقیت و پیشرفت','علاقه‌مند به برنامه‌نویسی و طراحی وب'],en:['Student | Technology & Computer Enthusiast','Learning, Creating, and Moving Forward','Interested in Programming & Web Design']};
+let phraseIndex=0,charIndex=0,deleting=false;
+function type(){const el=$('#typed'),arr=phrases[lang],word=arr[phraseIndex%arr.length];el.textContent=word.slice(0,charIndex);let delay=deleting?35:75;if(!deleting&&charIndex<word.length)charIndex++;else if(deleting&&charIndex>0)charIndex--;else if(!deleting){deleting=true;delay=1500}else{deleting=false;phraseIndex++;delay=350}setTimeout(type,delay)}
+type();
+function setLang(next){lang=next;document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('#langBtn').textContent=lang==='fa'?'EN':'فا';document.querySelectorAll('[data-fa]').forEach(el=>el.textContent=el.dataset[lang]);phraseIndex=0;charIndex=0;deleting=false;$('#typed').textContent='';}
+$('#langBtn').addEventListener('click',()=>setLang(lang==='fa'?'en':'fa'));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');e.target.querySelectorAll('.bar span').forEach(b=>b.style.width=b.dataset.width);observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const topBtn=$('#topBtn');window.addEventListener('scroll',()=>topBtn.classList.toggle('show',scrollY>500));topBtn.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+$('#year').textContent=new Date().getFullYear();
+const particles=$('#particles');for(let i=0;i<34;i++){const p=document.createElement('i');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDuration=(12+Math.random()*22)+'s';p.style.animationDelay=(-Math.random()*25)+'s';p.style.opacity=(.2+Math.random()*.55);particles.appendChild(p)}
 </script>
 </body></html>
