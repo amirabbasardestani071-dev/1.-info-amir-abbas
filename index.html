@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070914">
+<meta name="description" content="وب‌سایت رسمی و شخصی امیرعباس اردستانی">
+<title>AMIR ABBAS ARDESTANI — Personal Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#070914;--panel:#101426;--panel2:#151b31;--white:#f5f7ff;--muted:#a2abc2;--cyan:#62f5df;--blue:#6c8cff;--purple:#a879ff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 10%,#1a3260 0,transparent 34%),radial-gradient(ellipse at 85% 40%,#251747 0,transparent 32%),linear-gradient(145deg,#070914,#090d1c 60%,#080b16)}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,91%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,9,20,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{direction:ltr;font-weight:900;letter-spacing:1.2px;font-size:1.1rem}.logo b{color:var(--cyan)}.links{display:flex;gap:24px;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:7px 12px;font:inherit}
+.hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:80px 0 70px}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(98,245,223,.25);background:rgba(98,245,223,.07);color:var(--cyan);border-radius:100px;padding:6px 14px;font-size:.82rem}
+.pulse{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 14px var(--cyan)}
+h1{font-size:clamp(2.6rem,6vw,5.3rem);line-height:1.28;margin:22px 0 10px;font-weight:900;letter-spacing:-2px}
+.name{background:linear-gradient(100deg,var(--cyan),#8eb7ff 55%,#c39aff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:1.2rem;color:#d4d9e8;margin:0 0 12px}.desc{color:var(--muted);max-width:620px;font-size:1rem}
+.ctas{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 21px;border-radius:13px;border:1px solid var(--line);font-weight:700;transition:.25s}.btn:hover{transform:translateY(-3px);border-color:var(--cyan)}.btn-main{background:linear-gradient(110deg,#3bdbc9,#6b91ff);color:#07111a;border:0;box-shadow:0 10px 35px #45d9ca30}
+.visual{position:relative;display:grid;place-items:center;min-height:420px}.orbit{position:absolute;width:370px;height:370px;border:1px solid #6c8cff38;border-radius:50%;animation:spin 24s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 20px var(--cyan)}.orbit:before{top:48px;left:45px}.orbit:after{bottom:42px;right:32px;background:var(--purple);box-shadow:0 0 20px var(--purple)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{width:260px;height:300px;border-radius:38px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:linear-gradient(145deg,#172847,#111326 65%);border:1px solid #ffffff20;box-shadow:0 30px 100px #0009,0 0 60px #658bff20;transform:rotate(-3deg)}
+.monogram{font-size:5.5rem;font-weight:900;line-height:1;background:linear-gradient(135deg,var(--cyan),#91a7ff,var(--purple));-webkit-background-clip:text;color:transparent;direction:ltr}.core small{color:var(--muted);letter-spacing:3px;direction:ltr;font-size:.7rem;margin-top:15px}
+.float{position:absolute;background:#111a2ddd;border:1px solid var(--line);padding:9px 14px;border-radius:12px;color:#dce7ff;font-size:.82rem;backdrop-filter:blur(10px)}.f1{top:55px;right:0}.f2{bottom:65px;left:0}
+.section{padding:80px 0}.kicker{color:var(--cyan);font-size:.8rem;letter-spacing:2px;direction:ltr;text-align:right}.heading{font-size:2rem;margin:5px 0 28px;font-weight:800}.heading span{color:var(--cyan)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px}.glass{background:linear-gradient(145deg,#151b30dd,#0e1325dd);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 20px 60px #0002}.glass p{color:var(--muted);margin:0}.quote{font-size:1.15rem;color:#e9f1ff!important;border-right:3px solid var(--cyan);padding-right:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#151b30,#0c1121);border:1px solid var(--line);border-radius:20px;padding:23px;transition:.25s;position:relative;overflow:hidden}.card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#6c8cff0d;left:-50px;bottom:-60px}.card:hover{transform:translateY(-6px);border-color:#62f5df70}.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,#62f5df22,#8a83ff22);border:1px solid #ffffff12;margin-bottom:15px}.card h3{margin:0 0 7px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.91rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.stat{text-align:center;padding:20px 10px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}.stat strong{display:block;font-size:1.8rem;color:var(--cyan);direction:ltr}.stat span{font-size:.82rem;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:11px}.skill{padding:9px 16px;border:1px solid #6c8cff40;background:#6c8cff12;border-radius:12px;color:#dce5ff}
+.goal{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(110deg,#112b38,#17152f);border:1px solid #62f5df30;border-radius:24px;padding:30px}.goal h3{font-size:1.4rem;margin:0 0 8px}.goal p{color:var(--muted);margin:0;max-width:760px}.goal-mark{font-size:3.5rem}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.handle{direction:ltr;display:inline-block;color:var(--cyan);font-weight:800;font-size:1.05rem}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:55px}.visual{min-height:390px}.about{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.links{display:none;position:absolute;top:76px;right:0;left:0;padding:20px;background:#0c1121;flex-direction:column}.links.open{display:flex}.menu{display:block}.hero{padding-top:45px}.visual{transform:scale(.88);margin:-15px 0}.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.section{padding:58px 0}.goal{align-items:flex-start}.heading{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="logo" href="#home">INFO_<b>AMIR</b>_ABBAS</a>
+  <button class="menu" id="menu" aria-label="باز کردن منو">☰</button>
+  <nav class="links" id="links"><a href="#about">درباره من</a><a href="#education">تحصیلات</a><a href="#skills">مهارت‌ها</a><a href="#future">اهداف</a><a href="#contact">ارتباط</a></nav>
+</div></header>
+<main class="container">
+<section class="hero" id="home">
+  <div>
+    <div class="pill"><i class="pulse"></i> وب‌سایت شخصی و رسمی</div>
+    <h1>من <span class="name">امیرعباس<br>اردستانی</span> هستم.</h1>
+    <p class="subtitle">دانش‌آموز • علاقه‌مند به فناوری و دنیای کامپیوتر</p>
+    <p class="desc">به دنیای یادگیری، تکنولوژی و ساختن چیزهای تازه علاقه دارم. اینجا گوشه‌ای از مسیر، مهارت‌ها، دستاوردها و هدف‌های من را می‌بینید.</p>
+    <div class="ctas"><a class="btn btn-main" href="#about">کشف دنیای من <span>↙</span></a><a class="btn" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">ارتباط در ایتا ↗</a></div>
+  </div>
+  <div class="visual" aria-label="نشان حروف اول نام">
+    <div class="orbit"></div><div class="core"><div class="monogram">AA</div><small>AMIR ABBAS</small></div>
+    <div class="float f1">✦ آینده‌نگر و خلاق</div><div class="float f2">⌘ Tech enthusiast</div>
+  </div>
+</section>
+<section class="section" id="about">
+  <div class="kicker">01 / ABOUT ME</div><h2 class="heading">درباره <span>من</span></h2>
+  <div class="about">
+    <div class="glass"><p class="quote">«یادگیری متوقف نمی‌شود؛ هر مهارت تازه، یک قدم به آینده نزدیک‌تر است.»</p></div>
+    <div class="glass"><p>من امیرعباس اردستانی هستم؛ دانش‌آموزی با علاقه به کامپیوتر، برنامه‌نویسی و طراحی وب. تلاش می‌کنم با پشتکار و یادگیری مداوم توانایی‌هایم را توسعه بدهم و در آینده از دانش خود برای ساختن ایده‌های مفید و کمک به پیشرفت کشور استفاده کنم.</p></div>
+  </div>
+</section>
+<section class="section" id="education">
+  <div class="kicker">02 / EDUCATION & ACHIEVEMENTS</div><h2 class="heading">تحصیلات و <span>دستاوردها</span></h2>
+  <div class="cards">
+    <article class="card"><div class="ico">🎓</div><h3>آموزش زبان انگلیسی</h3><p>گذراندن ۱۷ ترم آموزش زبان؛ طبق اطلاعات اعلام‌شده، نمره تمام کارنامه‌های زبان ۱۰۰ بوده است. ادامه یادگیری در آموزشگاه گویا.</p></article>
+    <article class="card"><div class="ico">💻</div><h3>گواهینامه بین‌المللی ICDL</h3><p>دارای مدرک بین‌المللی ICDL در حوزه کامپیوتر از سازمان آموزش فنی‌وحرفه‌ای کشور؛ نمرات اعلام‌شده در بخش‌های ICDL همگی ۱۰۰.</p></article>
+    <article class="card"><div class="ico">🚀</div><h3>مسیر رشد</h3><p>علاقه‌مند به یادگیری مهارت‌های تازه، تجربه پروژه‌های عملی و توسعه توانایی‌های علمی و دیجیتال.</p></article>
+  </div>
+  <div class="stats"><div class="stat"><strong>17</strong><span>ترم آموزش زبان</span></div><div class="stat"><strong>100</strong><span>نمره کارنامه‌های زبان، طبق اعلام</span></div><div class="stat"><strong>ICDL</strong><span>مدرک بین‌المللی کامپیوتر</span></div></div>
+</section>
+<section class="section" id="skills">
+  <div class="kicker">03 / INTERESTS</div><h2 class="heading">مهارت‌ها و <span>علاقه‌مندی‌ها</span></h2>
+  <div class="skills"><span class="skill">⌨️ کامپیوتر</span><span class="skill">⌘ برنامه‌نویسی</span><span class="skill">🌐 طراحی وب‌سایت</span><span class="skill">📚 زبان انگلیسی</span><span class="skill">💡 ایده‌پردازی</span><span class="skill">📈 یادگیری مستمر</span></div>
+</section>
+<section class="section" id="future">
+  <div class="kicker">04 / MY VISION</div><h2 class="heading">نگاه من به <span>آینده</span></h2>
+  <div class="goal"><div><h3>هدف: مهندس کامپیوتر شدن</h3><p>می‌خواهم دانش خود را در زمینه کامپیوتر و فناوری عمیق‌تر کنم، برنامه‌نویسی را جدی‌تر دنبال کنم و در آینده با ساخت محصولات و راهکارهای کاربردی، سهمی در پیشرفت کشور داشته باشم.</p></div><div class="goal-mark">✧</div></div>
+</section>
+<section class="section" id="contact">
+  <div class="kicker">05 / CONTACT</div><h2 class="heading">راه‌های <span>ارتباط</span></h2>
+  <div class="glass contact"><div><h3 style="margin:0 0 5px">در فضای ایتا همراه من باشید</h3><span class="handle">@INFO_AMIR_ABBAS</span></div><a class="btn btn-main" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">ورود به صفحه ایتا ↗</a></div>
+</section>
+</main>
+<footer><div class="container foot"><span><b style="color:var(--cyan)">INFO_AMIR_ABBAS</b> — امیرعباس اردستانی</span><span>ساخته‌شده با علاقه به فناوری · © 2026</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
