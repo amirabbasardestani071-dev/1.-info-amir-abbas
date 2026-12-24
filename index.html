@@ -439,6 +439,43 @@ img,svg,video,canvas{max-width:100%;height:auto}
 @media (hover:none){.card:hover,.btn:hover,.contact-link:hover{transform:none}}
 </style>
 
+
+<style id="real-device-responsive-fix">
+/* Final layout fix: phones and tablets use a clean single-column hero */
+html, body { max-width:100%; overflow-x:hidden; }
+body { width:100%; }
+.container { width:min(1160px, calc(100% - 40px)) !important; }
+.nav { width:min(1120px, calc(100% - 32px)) !important; max-width:calc(100% - 32px); }
+.hero, .hero > div, .orbit-wrap { min-width:0; max-width:100%; }
+.lead, .section-desc, .timeline-item p, .contact-link span { min-width:0; overflow-wrap:anywhere; }
+@media (max-width:900px) {
+ .hero { display:flex !important; flex-direction:column !important; align-items:center !important; text-align:center !important; gap:18px !important; min-height:0 !important; padding:68px 0 42px !important; }
+ .hero > div:first-child { width:100% !important; max-width:760px !important; }
+ .lead { max-width:680px !important; margin-inline:auto !important; }
+ .hero-buttons, .social-line { justify-content:center !important; }
+ .orbit-wrap { width:100% !important; min-height:300px !important; }
+ .grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+ .dual, .contact { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+}
+@media (max-width:640px) {
+ .container { width:calc(100% - 30px) !important; }
+ .nav { width:calc(100% - 20px) !important; padding:9px 10px !important; gap:8px !important; }
+ .brand { font-size:11px !important; letter-spacing:0 !important; }
+ .actions { gap:6px !important; }
+ .btn { padding:9px 10px !important; font-size:12px !important; }
+ .hero { padding-top:48px !important; }
+ .hero h1 { font-size:clamp(34px,9.5vw,48px) !important; line-height:1.35 !important; letter-spacing:0 !important; }
+ .lead { font-size:14px !important; line-height:2 !important; }
+ .hero-buttons { width:100%; }
+ .hero-buttons .btn { flex:1 1 145px; max-width:240px; }
+ .orbit-wrap { min-height:260px !important; }
+ .orbit { width:min(230px,68vw) !important; }
+ .core { width:132px !important; height:132px !important; }
+ .grid, .dual, .contact { grid-template-columns:minmax(0,1fr) !important; }
+}
+@media (max-width:380px) { .brand {font-size:10px !important;} .nav {padding:8px !important;} .btn {font-size:11px !important;padding:8px !important;} }
+</style>
+
 </head>
 <body>
 <div id="particles"></div>
