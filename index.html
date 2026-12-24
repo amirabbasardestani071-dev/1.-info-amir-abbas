@@ -343,6 +343,102 @@ footer{border-top:1px solid #67eaff33!important;background:linear-gradient(180de
 @media(prefers-reduced-motion:reduce){body:after{animation:none!important}}
 </style>
 
+
+<style id="responsive-mobile-final">
+/* Responsive refinement for phones, tablets and desktop */
+*,*::before,*::after{min-width:0}
+html{width:100%;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;overflow-x:clip}
+img,svg,video,canvas{max-width:100%;height:auto}
+.container{width:min(1180px, calc(100% - 48px))!important}
+.nav{max-width:calc(100% - 32px);gap:14px}
+.navlinks{flex-wrap:wrap}
+.hero{min-width:0}
+.hero h1{overflow-wrap:anywhere}
+.lead,.section-desc,.panel p,.card p,.goal p{overflow-wrap:break-word}
+.timeline-item p{min-width:0;overflow-wrap:anywhere}
+.contact-link{min-width:0;gap:12px;overflow-wrap:anywhere}
+.contact-link strong{overflow-wrap:anywhere}
+@media (max-width:900px){
+ .container{width:min(100% - 40px,760px)!important}
+ .nav{width:calc(100% - 28px);top:8px;margin-top:8px;padding:11px 14px}
+ .navlinks{display:none}
+ .hero{grid-template-columns:minmax(0,1.1fr) minmax(250px,.9fr);gap:22px;min-height:auto;padding:76px 0 52px}
+ .hero h1{font-size:clamp(38px,6.5vw,60px)}
+ .orbit-wrap{min-height:320px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dual,.contact{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .section{padding:62px 0}
+}
+@media (max-width:640px){
+ .container{width:calc(100% - 32px)!important}
+ .nav{width:calc(100% - 20px);padding:9px 11px;border-radius:14px;gap:8px}
+ .brand{font-size:12px;letter-spacing:.5px;white-space:nowrap}
+ .actions{gap:6px;flex-shrink:0}
+ .btn{font-size:12px;padding:9px 10px;border-radius:10px;white-space:normal}
+ .hero{display:flex;flex-direction:column;text-align:center;padding:56px 0 34px;gap:8px}
+ .hero>div:first-child{width:100%}
+ .eyebrow{max-width:100%;font-size:11px;padding:8px 11px;justify-content:center}
+ .hero h1{font-size:clamp(35px,10vw,50px);line-height:1.28;letter-spacing:-.7px;margin:17px 0 10px}
+ .subtitle{font-size:clamp(14px,4vw,18px);min-height:48px;line-height:1.8}
+ .lead{font-size:14px;line-height:2;margin:8px auto 0;max-width:540px}
+ .hero-buttons{justify-content:center;gap:9px;margin-top:20px}
+ .hero-buttons .btn{flex:1 1 145px;max-width:230px;line-height:1.7}
+ .social-line{font-size:12px;line-height:2;overflow-wrap:anywhere}
+ .orbit-wrap{width:100%;min-height:285px;margin-top:8px;overflow:hidden}
+ .tech-photo{width:75%;max-width:300px;border-radius:23px}
+ .orbit{width:min(245px,70vw)}
+ .core{width:140px;height:140px;border-radius:27px}
+ .core strong{font-size:40px}
+ .orbit-tag{font-size:9px;padding:7px 9px}
+ .tag1{right:2%;top:10%}.tag2{left:1%;bottom:10%}.tag3{left:3%;top:13%}
+ .section{padding:48px 0}
+ .section-head{margin-bottom:22px}
+ .section h2{font-size:clamp(23px,6.5vw,30px);line-height:1.55}
+ .section-desc{font-size:13px;line-height:2}
+ .grid,.dual,.contact{grid-template-columns:minmax(0,1fr);gap:12px}
+ .card,.panel{padding:20px;border-radius:18px}
+ .card h3,.panel h3{font-size:16px;line-height:1.7}
+ .card p,.panel p{font-size:13px;line-height:2}
+ .timeline-item{padding:12px;gap:10px}
+ .timeline-item p{font-size:13px;line-height:1.9}
+ .chips{gap:7px}
+ .chip{font-size:11px;padding:7px 9px}
+ .skill-top{font-size:12px;gap:10px}
+ .goal{padding:20px;gap:14px;border-radius:18px}
+ .goal h3{font-size:19px;line-height:1.7}
+ .goal p{font-size:13px;line-height:2}
+ .contact-link{padding:15px;border-radius:15px}
+ .contact-link strong{font-size:13px}
+ footer{padding:25px 0 38px;line-height:2}
+ .release-meta{justify-content:center;gap:8px}
+ .top{bottom:14px;left:14px;width:40px;height:40px}
+}
+@media (max-width:380px){
+ .container{width:calc(100% - 24px)!important}
+ .brand{font-size:11px}
+ .nav{padding:8px}
+ .btn{font-size:11px;padding:8px}
+ .hero h1{font-size:34px}
+ .hero-buttons .btn{flex-basis:100%;max-width:260px}
+ .orbit-wrap{min-height:255px}
+ .orbit{width:220px}
+ .core{width:128px;height:128px}
+ .core strong{font-size:36px}
+ .section{padding:42px 0}
+ .card,.panel{padding:17px}
+}
+@media (min-width:641px) and (max-width:900px){
+ .hero{grid-template-columns:1fr; text-align:center}
+ .hero>div:first-child{max-width:720px;margin:auto}
+ .lead{margin-inline:auto}
+ .hero-buttons,.social-line{justify-content:center}
+ .orbit-wrap{width:100%;min-height:340px}
+ .dual,.contact{grid-template-columns:1fr 1fr}
+}
+@media (hover:none){.card:hover,.btn:hover,.contact-link:hover{transform:none}}
+</style>
+
 </head>
 <body>
 <div id="particles"></div>
