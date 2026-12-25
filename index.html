@@ -31,6 +31,8 @@ footer{padding:30px 0 45px;text-align:center;color:#8392ad;border-top:1px solid 
 @media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;padding-top:65px;gap:15px}.lead{margin:auto}.hero-buttons,.social-line{justify-content:center}.orbit-wrap{min-height:330px}.grid{grid-template-columns:1fr 1fr}.navlinks{display:none}.dual,.contact{grid-template-columns:1fr}.goal{align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}.nav{padding:10px}.brand{font-size:13px}.btn{padding:9px 11px}.hero h1{letter-spacing:-1px}.orbit{width:270px}.core{width:150px;height:150px}.core strong{font-size:43px}.section{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
 <style>
@@ -84,9 +86,9 @@ body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opac
 .visual-tile:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#050a19ed,#08162b33)}
 .visual-tile span{position:absolute;top:13px;right:15px;color:#a6eaff;font:600 11px "Orbitron",sans-serif}
 .visual-tile b{font:700 12px "Space Grotesk",sans-serif;letter-spacing:2px;color:#f4fbff}
-.visual-chip{background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80")}
-.visual-code{background-image:url("https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=80")}
-.visual-future{background-image:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80")}
+.visual-chip{background-image:url("tech.webp")}
+.visual-code{background-image:url("tech.webp")}
+.visual-future{background-image:url("tech.webp")}
 .card,.panel{border-color:#75dfff26;background:linear-gradient(145deg,rgba(18,31,59,.82),rgba(8,15,32,.78));
  box-shadow:0 20px 55px #0005,inset 0 1px #ffffff0b;backdrop-filter:blur(18px)}
 .card{border-radius:23px}
@@ -133,6 +135,8 @@ footer{border-color:#70dfff20;line-height:2}
  .release-meta{flex-wrap:wrap;font-size:10px}
 }
 @media(min-width:1200px){.container{width:min(1160px,90%)}}
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
 
@@ -171,7 +175,7 @@ body:after{content:"";position:fixed;inset:-25%;z-index:-2;pointer-events:none;
 .btn.primary{background:linear-gradient(110deg,#5b78ff,#22d6e9 65%,#7ef4dc);box-shadow:0 8px 30px #24cde644,inset 0 1px #ffffff90}
 .hero{position:relative;min-height:90vh;padding-top:100px}
 .hero:before{content:"";position:absolute;z-index:-1;top:7%;right:-8%;width:75%;height:78%;border-radius:48px;
- background:linear-gradient(90deg,#030611e8 0%,#030611a8 40%,#03061145 100%),linear-gradient(0deg,#030611b5,transparent 75%),url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=85") center/cover;
+ background:linear-gradient(90deg,#030611e8 0%,#030611a8 40%,#03061145 100%),linear-gradient(0deg,#030611b5,transparent 75%),url("tech.webp") center/cover;
  opacity:.24;filter:saturate(.75) contrast(1.18);mask-image:linear-gradient(90deg,transparent 0%,#000 25%,#000 82%,transparent 100%);pointer-events:none}
 .hero:after{content:"";position:absolute;top:12%;right:3%;width:180px;height:180px;border:1px solid #69eaff24;border-radius:50%;box-shadow:0 0 70px #39cfff12,inset 0 0 60px #39cfff0a;z-index:-1;pointer-events:none}
 .hero h1{font-weight:900;text-shadow:0 12px 55px #000b}
@@ -229,6 +233,8 @@ footer{border-color:#70dfff25;background:linear-gradient(180deg,transparent,#050
 @media(prefers-reduced-motion:reduce){
  body:after{animation:none}
 }
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
 
@@ -244,7 +250,7 @@ body{
  font-family:"Vazirmatn","Space Grotesk",sans-serif!important;color:#f4f8ff!important;
  background:
   linear-gradient(180deg,rgba(4,8,20,.72),rgba(4,8,20,.96)),
-  url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=90") center top/cover fixed,
+  url("tech.webp") center top/cover fixed,
   #050711!important;
 }
 body:before{
@@ -276,7 +282,7 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opac
 .hero:before{
  content:"";position:absolute;inset:8% -7% 7% 22%;z-index:0;border-radius:34px;
  background:linear-gradient(90deg,#050914 0%,#050914d9 28%,#05091455 75%,#05091499),
- url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=90") center/cover!important;
+ url("tech.webp") center/cover!important;
  border:1px solid #64eaff25;box-shadow:0 30px 100px #0009;opacity:.8;pointer-events:none
 }
 .hero:after{content:"";position:absolute;right:5%;top:12%;width:240px;height:240px;border:1px solid #6deaff33;border-radius:50%;box-shadow:0 0 100px #31cfff1c,inset 0 0 60px #31cfff12;pointer-events:none}
@@ -341,6 +347,8 @@ footer{border-top:1px solid #67eaff33!important;background:linear-gradient(180de
  .release-meta{flex-wrap:wrap!important}
 }
 @media(prefers-reduced-motion:reduce){body:after{animation:none!important}}
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
 
@@ -437,6 +445,8 @@ img,svg,video,canvas{max-width:100%;height:auto}
  .dual,.contact{grid-template-columns:1fr 1fr}
 }
 @media (hover:none){.card:hover,.btn:hover,.contact-link:hover{transform:none}}
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
 
@@ -474,8 +484,54 @@ body { width:100%; }
  .grid, .dual, .contact { grid-template-columns:minmax(0,1fr) !important; }
 }
 @media (max-width:380px) { .brand {font-size:10px !important;} .nav {padding:8px !important;} .btn {font-size:11px !important;padding:8px !important;} }
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
+<style>
+#snow2027{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+#snow2027 i{position:absolute;top:-30px;color:white;font-style:normal;animation:snowfall linear infinite;text-shadow:0 0 7px #bdefff}
+@keyframes snowfall{to{transform:translate(30px,110vh)}}
+.xmasbox{position:relative;margin:20px auto;padding:24px;border:1px solid #78cfff;border-radius:20px;background:linear-gradient(120deg,#10264f,#30204e);color:white;text-align:center;overflow:hidden}
+.xmasbox img{max-width:180px;width:100%;border-radius:16px;animation:floatX 4s ease-in-out infinite}
+@keyframes floatX{50%{transform:translateY(-8px)}}
+#v3modal{position:fixed;inset:0;z-index:9999;background:#020b20e8;display:grid;place-items:center;padding:18px}
+#v3modal[hidden]{display:none}
+#v3modal article{width:min(440px,100%);box-sizing:border-box;padding:24px;border:1px solid #79dfff;border-radius:24px;background:#101d3c;color:white;text-align:center;box-shadow:0 0 45px #37baff66}
+#v3modal img{width:100%;max-height:180px;object-fit:cover;border-radius:16px}
+#holdskip{position:relative;touch-action:none;user-select:none;cursor:pointer;padding:15px 25px;border:1px solid #8ce7ff;border-radius:12px;background:linear-gradient(90deg,#176dc7 var(--hold,0%),#172b50 var(--hold,0%));color:white;font-size:17px}
+@media(prefers-reduced-motion:reduce){#snow2027{display:none}.xmasbox img{animation:none}}
+</style><style>
+
+html,body{max-width:100%;overflow-x:clip}
+body{font-family:Vazirmatn,Tahoma,Arial,sans-serif}
+.hero>*,.grid>*,.dual>*,.contact>*,.panel,.card{min-width:0;max-width:100%}
+h1,h2,h3,p,.brand,.footer-name,.social-line{overflow-wrap:anywhere}
+img{max-width:100%;height:auto}
+.nav{max-width:calc(100% - 24px)}
+@media(max-width:640px){
+ body{font-size:15px}
+ .nav{width:calc(100% - 16px)!important;max-width:calc(100% - 16px);padding:8px!important;gap:6px!important}
+ .brand{font-family:Vazirmatn,Tahoma,sans-serif!important;font-size:12px!important;letter-spacing:0!important;white-space:nowrap}
+ .navlinks{gap:7px!important;font-size:11px!important;flex-wrap:wrap;justify-content:center}
+ .actions{gap:4px;flex-shrink:0}
+ .actions .btn{font-size:11px!important;padding:7px 8px!important}
+ .hero h1{font-size:clamp(30px,8.5vw,46px)!important;line-height:1.45!important;letter-spacing:0!important}
+ .subtitle{font-size:15px!important;min-height:44px}
+ .lead{font-size:14px!important;line-height:2!important}
+ .section h2{font-size:clamp(23px,6vw,32px)!important;line-height:1.5}
+ .section{padding:42px 0}
+ .card,.panel{padding:18px!important}
+ .hero-buttons{gap:8px}
+ .hero-buttons .btn{padding:9px 10px!important}
+ .orbit-wrap{min-height:300px;max-width:100%;overflow:hidden}
+ .orbit{width:min(290px,70vw)}
+ .v3-visual{max-width:100%!important}
+ .release-meta{flex-wrap:wrap;justify-content:center}
+}
+@media(max-width:380px){.navlinks{display:none!important}.brand{font-size:11px!important}}
+
+</style>
 </head>
 <body>
 <div id="particles"></div>
@@ -485,7 +541,11 @@ body { width:100%; }
   <div class="actions"><button class="btn" id="langBtn" aria-label="Change language">EN</button><a class="btn primary" href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">Eitaa ↗</a></div>
 </nav>
 <main class="container">
-<section class="hero">
+<div id="snow2027" aria-hidden="true"></div>
+<aside class="xmasbox" dir="rtl"><div style="font-size:38px">🎄 ❄️ 🎁</div><h2 data-fa="کریسمس ۲۰۲۷ مبارک" data-en="Merry Christmas 2027">کریسمس ۲۰۲۷ مبارک</h2><p data-fa="آرزوی صلح، شادی و مهربانی برای همه در کریسمس ۲۰۲۷." data-en="Wishing everyone peace, joy and kindness this Christmas 2027.">آرزوی صلح، شادی و مهربانی برای همه در کریسمس ۲۰۲۷.</p></aside>
+<aside class="xmasbox" dir="rtl"><div style="font-size:38px">🚀 ✨</div><h2 data-fa="نسخه ۳ به‌زودی!" data-en="Version 3 coming soon!">نسخه ۳ به‌زودی!</h2><p data-fa="طراحی تازه، امکانات جدید و تصاویر متحرک بیشتر؛ منتظر نسخه بعدی باشید." data-en="A fresh design, new features and more animated images are coming soon.">طراحی تازه، امکانات جدید و تصاویر متحرک بیشتر؛ منتظر نسخه بعدی باشید.</p></aside>
+<div id="v3modal" dir="rtl" role="dialog" aria-modal="true" aria-labelledby="v3title"><article><div style="font-size:54px">🚀</div><h2 id="v3title">نسخه ۳ به‌زودی!</h2><p>امکانات تازه و طراحی جذاب‌تر در راه است.</p><p id="holdlabel">برای رد کردن، دکمه را ۳ ثانیه نگه دارید.</p><button id="holdskip" type="button" aria-describedby="holdlabel">رد کردن · ۳ ثانیه</button></article></div><section class="hero">
+<img class="v3-visual" src="tech.webp" alt="تصویر کارتونی فناوری و برنامه‌نویسی">
  <div>
   <span class="eyebrow"><i class="pulse"></i><span data-fa="خوش آمدید به فضای شخصی من" data-en="WELCOME TO MY DIGITAL SPACE">خوش آمدید به فضای شخصی من</span></span>
   <h1><span data-fa="امیرعباس" data-en="AMIR ABBAS">امیرعباس</span><br><span class="gradient" data-fa="اردستانی" data-en="ARDESTANI">اردستانی</span></h1>
@@ -495,7 +555,7 @@ body { width:100%; }
   <div class="social-line"><span data-fa="شناسه اصلی:" data-en="MAIN ID:">شناسه اصلی:</span> <a href="https://eitaa.com/INFO_AMIR_ABBAS" target="_blank" rel="noopener">@INFO_AMIR_ABBAS</a></div>
  </div>
  <div class="orbit-wrap" aria-label="AA digital emblem">
-  <div class="tech-photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt=""></div><div class="orbit"><div class="core"><div><strong>AA</strong><br><span>AMIR ABBAS</span></div></div></div><span class="orbit-tag tag1">TECH &amp; IT</span><span class="orbit-tag tag2">LEARN • CREATE</span><span class="orbit-tag tag3">FUTURE</span></div>
+  <div class="tech-photo" aria-hidden="true"><img src="tech.webp" alt=""></div><div class="orbit"><div class="core"><div><strong>AA</strong><br><span>AMIR ABBAS</span></div></div></div><span class="orbit-tag tag1">TECH &amp; IT</span><span class="orbit-tag tag2">LEARN • CREATE</span><span class="orbit-tag tag3">FUTURE</span></div>
 </section>
 <section class="section reveal" id="about">
  <div class="section-head"><span class="kicker">01 / ABOUT</span><h2 data-fa="درباره من | About Me" data-en="About Me">درباره من | About Me</h2><p class="section-desc" data-fa="یادگیری برای من فقط جمع‌کردن اطلاعات نیست؛ فرصتی است برای ساختن ایده‌ها، حل مسئله و تبدیل علاقه به توانایی واقعی. تلاش می‌کنم هر روز چیز تازه‌ای یاد بگیرم و قدمی به هدف‌هایم نزدیک‌تر شوم." data-en="Learning is more than collecting information. It is a way to build ideas, solve problems, and turn curiosity into real skills. I aim to learn something new and move one step closer to my goals every day.">یادگیری برای من فقط جمع‌کردن اطلاعات نیست؛ فرصتی است برای ساختن ایده‌ها، حل مسئله و تبدیل علاقه به توانایی واقعی. تلاش می‌کنم هر روز چیز تازه‌ای یاد بگیرم و قدمی به هدف‌هایم نزدیک‌تر شوم.</p></div>
@@ -506,6 +566,7 @@ body { width:100%; }
  </div>
 </section>
 <section class="section reveal" id="journey">
+<img class="v3-visual" loading="lazy" src="education.webp" alt="تصویر نمادین یادگیری و گواهینامه کامپیوتر">
  <div class="section-head"><span class="kicker">02 / JOURNEY</span><h2 data-fa="مسیر آموزشی و دستاوردها" data-en="Education & Achievements">مسیر آموزشی و دستاوردها</h2><p class="section-desc" data-fa="هر تجربه آموزشی، فرصتی برای تقویت مهارت‌ها و ساختن پایه‌ای محکم‌تر برای آینده است." data-en="Every learning experience is a chance to strengthen my skills and build a stronger foundation for the future.">هر تجربه آموزشی، فرصتی برای تقویت مهارت‌ها و ساختن پایه‌ای محکم‌تر برای آینده است.</p></div>
  <div class="dual">
   <div class="panel"><h3 data-fa="آموزش و یادگیری" data-en="Learning Path">آموزش و یادگیری</h3><div class="timeline">
@@ -536,7 +597,7 @@ body { width:100%; }
 </section>
 </main>
 <footer><div class="container"><span class="footer-name">AMIR ABBAS ARDESTANI</span><p data-fa="ساخته‌شده با علاقه به یادگیری، فناوری و آینده." data-en="Built with curiosity for learning, technology, and the future.">ساخته‌شده با علاقه به یادگیری، فناوری و آینده.</p>© <span id="year">2027</span> — All rights reserved.
-  <div class="release-meta"><span>VERSION 2.0</span><i></i><span>تاریخ انتشار: ۳ دی ۱۴۰۵</span></div></div></footer>
+  <div class="release-meta"><span>VERSION 3.0</span><i></i><span>تاریخ انتشار: ۴ دی ۱۴۰۵</span></div></div></footer>
 <button class="top" id="topBtn" aria-label="Back to top">↑</button>
 <script>
 const $=s=>document.querySelector(s);let lang='fa';
@@ -611,6 +672,14 @@ html::after {
 @media (prefers-reduced-motion: reduce) {
   html::before { animation: none !important; }
 }
+
+.v3-visual{display:block;width:min(100%,520px);margin:24px auto;border-radius:28px;box-shadow:0 0 35px #1266ff55;animation:floatVisual 5s ease-in-out infinite;transition:transform .3s}.v3-visual:hover{transform:scale(1.03)}@keyframes floatVisual{0%,100%{translate:0 0}50%{translate:0 -10px}}@media(prefers-reduced-motion:reduce){.v3-visual{animation:none}}
 </style>
 
-</body></html>
+<script>
+(()=>{const snow=document.getElementById('snow2027');for(let i=0;i<30;i++){const f=document.createElement('i');f.textContent='❄';f.style.left=Math.random()*100+'%';f.style.fontSize=10+Math.random()*14+'px';f.style.animationDuration=7+Math.random()*10+'s';f.style.animationDelay=-Math.random()*15+'s';snow.append(f)}
+const modal=document.getElementById('v3modal'),btn=document.getElementById('holdskip');let timer,start;
+function reset(){clearInterval(timer);timer=null;btn.style.setProperty('--hold','0%')}
+function begin(e){if(e.type==='keydown'&&!['Enter',' '].includes(e.key))return;e.preventDefault();if(timer)return;start=performance.now();timer=setInterval(()=>{let p=Math.min(100,(performance.now()-start)/30);btn.style.setProperty('--hold',p+'%');if(p>=100){reset();modal.hidden=true}},30)}
+btn.addEventListener('pointerdown',begin);btn.addEventListener('pointerup',reset);btn.addEventListener('pointerleave',reset);btn.addEventListener('pointercancel',reset);btn.addEventListener('keydown',begin);btn.addEventListener('keyup',reset);btn.addEventListener('blur',reset);
+})();</script></body></html>
